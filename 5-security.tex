@@ -200,9 +200,10 @@ sumber secara otomatis dengan menggunakan beberapa \emph{rules}.
 Namun software semacam ini masih sedikit dan mahal harganya.
 
 Diberikan sebuah kode Python seperti berikut, dapatkan AI menemukan
-masalahnya. 
+masalahnya. Jawabannya adalah dapat. Mari kita lihat.
 
 \hrule
+{\small
 \begin{verbatim}
 def login(username, password):
     if username == "admin" and password == "admin123":
@@ -222,9 +223,9 @@ berada di berkas "bad-code/python3.py"
 
 Hasilnya adalah ditemukan beberapa masalah. Yang utamanya adalah 
 \emph{hardcode credetial}, yaitu menanamkan userid dan password
-di dalam kode.
+di dalam kodei (CWE-798).
 Masalah lainnya adalah password yang diberikan juga dalam bentuk yang 
-transparan (\emph{plain text}), yang dapat langsung dilihat.
+transparan (\emph{plain text}), yang dapat langsung dilihat (CWE-256/916).
 Password biasanya disandikan (\emph{encrypted}) dengan menggunakan berbagai
 algoritma yang sudah standar.
 Untuk melakukan proses otentikasi sebaiknya menggunakan \emph{library}
