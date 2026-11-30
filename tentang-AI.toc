@@ -18,16 +18,17 @@
 \contentsline {section}{\numberline {3.7}AI Menghabiskan Air?}{20}{section.3.7}%
 \contentsline {chapter}{\chapternumberline {4}Tata Kelola AI}{22}{chapter.4}%
 \contentsline {section}{\numberline {4.1}Siapa Yang Boleh Menggunakan AI}{23}{section.4.1}%
-\contentsline {chapter}{\chapternumberline {5}AI dan Cybersecurity}{24}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Prinsip Keamanan}{25}{section.5.1}%
-\contentsline {subsection}{Confidentiality}{25}{section*.3}%
-\contentsline {subsection}{Integrity}{26}{section*.4}%
-\contentsline {subsection}{Availability}{26}{section*.5}%
-\contentsline {section}{\numberline {5.2}AI untuk penetration testing}{26}{section.5.2}%
-\contentsline {subsection}{Recon}{28}{section*.6}%
-\contentsline {section}{\numberline {5.3}Source Code Bug / Flaw Detection}{29}{section.5.3}%
-\contentsline {section}{\numberline {5.4}Malware Detection}{31}{section.5.4}%
-\contentsline {chapter}{\chapternumberline {6}Kesadaran - Consciousness}{32}{chapter.6}%
-\contentsline {chapter}{Epilog}{33}{chapter*.8}%
-\contentsline {chapter}{Bibliografi}{34}{chapter*.10}%
-\contentsline {chapter}{Indeks}{35}{chapter*.11}%
+\contentsline {chapter}{\chapternumberline {5}Pemrograman AI}{24}{chapter.5}%
+\contentsline {chapter}{\chapternumberline {6}AI dan Cybersecurity}{26}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Prinsip Keamanan}{27}{section.6.1}%
+\contentsline {subsection}{Confidentiality}{27}{section*.3}%
+\contentsline {subsection}{Integrity}{28}{section*.4}%
+\contentsline {subsection}{Availability}{28}{section*.5}%
+\contentsline {section}{\numberline {6.2}AI untuk penetration testing}{28}{section.6.2}%
+\contentsline {subsection}{Recon}{30}{section*.6}%
+\contentsline {section}{\numberline {6.3}Source Code Bug / Flaw Detection}{31}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Malware Detection}{33}{section.6.4}%
+\contentsline {chapter}{\chapternumberline {7}Kesadaran - Consciousness}{34}{chapter.7}%
+\contentsline {chapter}{Epilog}{35}{chapter*.8}%
+\contentsline {chapter}{Bibliografi}{36}{chapter*.10}%
+\contentsline {chapter}{Indeks}{37}{chapter*.11}%
