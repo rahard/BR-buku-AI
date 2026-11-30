@@ -22,6 +22,9 @@ dan kemampuan menggabungkan berbagai kejadian menjadi sebuah
 masalah yang signifikan.
 Lawakannya adalah dia seperti menggunakan steroid.
 
+Sesungguhnya bahasan topik terkait cybersecurity ini
+dapat menjadi buku tersendiri.
+
 \section{Prinsip Keamanan}
 Pada prinsipnya keamanan itu dapat didefinisikan dengan:
 \begin{itemize}
@@ -30,9 +33,12 @@ Pada prinsipnya keamanan itu dapat didefinisikan dengan:
 \item availability\index{availability} (ketersediaan).
 \end{itemize}
 Ketiga ini dapat dikatakan sebagai aspek security
-atau \emph{security goals}. Seringkali mereka disebut CIA.
+atau \emph{security goals}. Seringkali mereka disebut CIA,
+mengambil huruf awal dari ketiga aspek tersebut.
 Tentu saja masih ada aspek keamanan lainnya tetapi tidak sefundamental
-ketiga hal di atas.
+ketiga hal di atas. Aspek lainnya ini antara lain
+\emph{authentication}, \emph{access control},
+\emph{auditability}, dan \emph{non-repudiation}.
 
 \subsection{Confidentiality}
 Data hanya boleh diakses oleh pihak yang berhak.
@@ -41,6 +47,14 @@ Jika data yang dirahasiakan adalah data pribadi, dia disebut privasi.
 Contoh serangan terhadap aspek ini adalah
 kebocoran data, akses yang diterobos sehingga data dapat diakses
 oleh yang tidak berhak.
+
+Perlindungan terhadap aspek ini dapat dilakukan dengan berbagai
+cara seperti hal-hal berikut di bawah ini:
+\begin{itemize}
+\item penggunakan kriptografi (enkripsi dan dekripsi);
+\item penerapan pembatasan akses;
+\item segmentasi jaringan.
+\end{itemize}
 
 
 \subsection{Integrity}
@@ -169,6 +183,53 @@ Pada tahap recon seperti ini biasanya selain port terbuka yang dicari
 juga sekalian dicari aplikasi (server) apa yang memberikan layanan tersebut.
 Proses ini biasanya disebut \emph{banner grabbing} karena dia mencoba
 menangkap banner yang biasanya ditampilkan oleh server.
+
+
+\section{Source Code Bug / Flaw Detection}
+Pada bagian ini kita akan mencoba menggunakan AI untuk menguji kode
+software melalui analisis kode sumbernya (\emph{source code}).
+Sebelum ada AI, evaluasi kode sumber dilakukan dengan menggunakan mata.
+Maksudnya dievaluasi secara manual.
+Bahkan ada pepatah yang mengatakan:
+\begin{quote}
+Given enough eyeballs, all bugs are shallow.
+\end{quote}
+
+Kemudian mulai muncul software untuk melakukan \emph{scanning} kode
+sumber secara otomatis dengan menggunakan beberapa \emph{rules}.
+Namun software semacam ini masih sedikit dan mahal harganya.
+
+Diberikan sebuah kode Python seperti berikut, dapatkan AI menemukan
+masalahnya. 
+
+\hrule
+\begin{verbatim}
+def login(username, password):
+    if username == "admin" and password == "admin123":
+        return True
+    return False
+
+print(login("admin", "admin123"))
+\end{verbatim}
+\hrule
+
+Model yang saya gunakan adalah "Deepseek-v4.1-flash-1017".
+Perintah yang diberikan adalah:
+\begin{verbatim}
+apa yang menjadi masalah dari kode python yang 
+berada di berkas "bad-code/python3.py"
+\end{verbatim}
+
+Hasilnya adalah ditemukan beberapa masalah. Yang utamanya adalah 
+\emph{hardcode credetial}, yaitu menanamkan userid dan password
+di dalam kode.
+Masalah lainnya adalah password yang diberikan juga dalam bentuk yang 
+transparan (\emph{plain text}), yang dapat langsung dilihat.
+Password biasanya disandikan (\emph{encrypted}) dengan menggunakan berbagai
+algoritma yang sudah standar.
+Untuk melakukan proses otentikasi sebaiknya menggunakan \emph{library}
+yang sudah ada saja daripada mengembangkan sendiri.
+
 
 \section{Malware Detection}
 Sudah ada beberapa penelitian terkait dengan pemanfaatan AI - dalam hal ini

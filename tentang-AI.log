@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026/Homebrew) (preloaded format=xelatex 2026.3.4)  27 NOV 2026 17:57
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026/Homebrew) (preloaded format=xelatex 2026.3.4)  30 NOV 2026 11:07
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1440,37 +1440,69 @@ Underfull \hbox (badness 1189) in paragraph at lines 14--24
 \TU/Charter(0)/m/n/10.95 ingat yang luar biasa, dan kemampuan menggabungkan
  []
 
+
+Underfull \hbox (badness 1400) in paragraph at lines 25--27
+[]\TU/Charter(0)/m/n/10.95 Sesungguhnya bahasan topik terkait cybersecurity ini
+
+ []
+
 [24
 
 
 
 
-]
-Underfull \hbox (badness 2126) in paragraph at lines 56--65
+] [25]
+Underfull \hbox (badness 2126) in paragraph at lines 70--79
 \TU/Charter(0)/m/n/10.95 token juga masuk ke kategori serangan DoS. Serangan
  []
 
-[25]
-Underfull \hbox (badness 3049) in paragraph at lines 82--91
+
+Underfull \hbox (badness 3049) in paragraph at lines 96--105
 []\TU/Charter(0)/m/n/10.95 Penetration testing pada awalnya dipopulerkan oleh
  []
 
 
-Underfull \hbox (badness 1331) in paragraph at lines 82--91
+Underfull \hbox (badness 1331) in paragraph at lines 96--105
 \TU/Charter(0)/m/n/10.95 Sebelum ini Dan Farmer dikenal dengan karyanya yang
  []
 
-[26]
-Underfull \hbox (badness 1097) in paragraph at lines 119--123
+[26] [27]
+Underfull \hbox (badness 1097) in paragraph at lines 133--137
 []\TU/Charter(0)/m/n/10.95 Greybox melakukan simulasi valid user. Artinya dia
  []
 
-[27]
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `lmtt' (encoding: TU).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
- [28]) [29]
+[28]
+Underfull \hbox (badness 1454) in paragraph at lines 189--194
+\TU/Charter(0)/m/n/10.95 menguji kode software melalui analisis kode sumbernya
+ []
+
+[29]
+Underfull \hbox (badness 3471) in paragraph at lines 198--201
+[]\TU/Charter(0)/m/n/10.95 Kemudian mulai muncul software untuk melakukan
+ []
+
+
+Overfull \hbox (20.44173pt too wide) in paragraph at lines 208--208
+[]    \TU/lmtt/m/n/10.95 if username == "admin" and password == "admin123":[] 
+ []
+
+
+Underfull \hbox (badness 2158) in paragraph at lines 223--232
+\TU/Charter(0)/m/n/10.95 utamanya adalah \TU/Charter(0)/m/it/10.95 hardcode cre
+detial\TU/Charter(0)/m/n/10.95 , yaitu menanamkan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 223--232
+\TU/Charter(0)/m/n/10.95 disandikan (\TU/Charter(0)/m/it/10.95 encrypted\TU/Cha
+rter(0)/m/n/10.95 ) dengan menggunakan berbagai
+ []
+
+[30]) [31]
 \openout2 = `6-kesadaran.aux'.
 
  (./6-kesadaran.tex
@@ -1480,21 +1512,21 @@ Underfull \hbox (badness 2096) in paragraph at lines 7--88
 []\TU/Charter(0)/m/n/10.95 Banyak orang yang berpendapat ini adalah masalah
  []
 
-[30
+[32
 
 
 
 
-] (./tentang-AI.bbl [31
+] (./tentang-AI.bbl [33
 
 
 
 
 ]
 bibitemlist
-) (./tentang-AI.ind [32
+) (./tentang-AI.ind [34
 
-] [33
+] [35
 
 
 
@@ -1510,15 +1542,15 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2020/03/25>
  ***********
 Package rerunfilecheck Info: File `tentang-AI.out' has not changed.
-(rerunfilecheck)             Checksum: 4269D453FFB4ECC3A57953DC73D58161;1747.
+(rerunfilecheck)             Checksum: D39D04F58D5FDA829C450B2612C29953;1841.
  ) 
 Here is how much of TeX's memory you used:
  29335 strings out of 468168
  581526 string characters out of 5423555
- 1078936 words of memory out of 5000000
+ 1078940 words of memory out of 5000000
  57560 multiletter control sequences out of 15000+600000
  635655 words of font info for 104 fonts, out of 8000000 for 9000
  1352 hyphenation exceptions out of 8191
  85i,12n,104p,1009b,807s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on tentang-AI.pdf (36 pages).
+Output written on tentang-AI.pdf (38 pages).

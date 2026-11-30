@@ -21,12 +21,13 @@
 \contentsline {chapter}{\chapternumberline {5}AI dan Cybersecurity}{24}{chapter.5}%
 \contentsline {section}{\numberline {5.1}Prinsip Keamanan}{25}{section.5.1}%
 \contentsline {subsection}{Confidentiality}{25}{section*.3}%
-\contentsline {subsection}{Integrity}{25}{section*.4}%
-\contentsline {subsection}{Availability}{25}{section*.5}%
+\contentsline {subsection}{Integrity}{26}{section*.4}%
+\contentsline {subsection}{Availability}{26}{section*.5}%
 \contentsline {section}{\numberline {5.2}AI untuk penetration testing}{26}{section.5.2}%
 \contentsline {subsection}{Recon}{28}{section*.6}%
-\contentsline {section}{\numberline {5.3}Malware Detection}{29}{section.5.3}%
-\contentsline {chapter}{\chapternumberline {6}Kesadaran - Consciousness}{30}{chapter.6}%
-\contentsline {chapter}{Epilog}{31}{chapter*.8}%
-\contentsline {chapter}{Bibliografi}{32}{chapter*.10}%
-\contentsline {chapter}{Indeks}{33}{chapter*.11}%
+\contentsline {section}{\numberline {5.3}Source Code Bug / Flaw Detection}{29}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Malware Detection}{31}{section.5.4}%
+\contentsline {chapter}{\chapternumberline {6}Kesadaran - Consciousness}{32}{chapter.6}%
+\contentsline {chapter}{Epilog}{33}{chapter*.8}%
+\contentsline {chapter}{Bibliografi}{34}{chapter*.10}%
+\contentsline {chapter}{Indeks}{35}{chapter*.11}%
