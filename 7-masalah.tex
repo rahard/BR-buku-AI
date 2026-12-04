@@ -1,0 +1,77 @@
+\chapter{Masalah AI}
+Pada bagian ini kita akan bahas permasalahan AI yang belum dibahas
+pada bagian-bagian sebelumnya.
+Yang disebut ``masalah'' di sini mungkin bukan masalah dalam artian
+sebetulnya tetapi sesuatu yang saya anggap sebagai ``masalah''.
+Memusingkan bukan?. Nanti kita lihat.
+
+\section{Overdesign}
+AI bisa kita suruh untuk membuat program.
+Kita tinggal memberi perintah atau penjelasan (deskripsi) apa yang kita mau
+dan AI nanti akan membuatkan programnya untuk kita.
+Istilah kerennya adalah \emph{vibe coding}.
+
+Sering kali hasilnya tidak sekaligus jadi tetapi membutuhkan beberapa
+iterasi. Hasil pertama kita komentari kurang begini begitu.
+AI akan menyesuaikan kodingannya sesuai dengan komentar kita itu.
+Nah di sini letak ``masalahnya''.
+
+Kadang (seringkali?) AI itu melakukan ``over design'' atau ``over thinking''.
+Contohnya begini.
+Misal kita minta AI membuatkan sebuah laporan yang berisi tiga kolom;
+kolom pertama berisi keterangan, kolom kedua berisi data (angka) yang
+diperoleh dari sebuah laporan (misal dari database), dan kolom ketiga
+berisi kolom angka lagi.
+Hasilnya sudah keluar dan terlihat ok, tetapi kita ingin membuat sebuah
+poerubahan: tukar kolom kedua dan ketiga.
+Kalau kita yang membuat koding sendiri, ini sesuatu yang ``tidak mudah''.
+(Saya beri tanda kutip karena bisa jadi dia juga tidak mudah, tetapi
+dalam kasus ini sebetulnya mudah.)
+Instruksi kita itu sebetulnya dimengerti oleh sistem AI.
+Dia kemudian melakukan perubahan, tetapi ternyata dia pikir perubahannya
+tidak mudah dan dia memikirkan cara yang ``lebih baik'' untuk mengambil
+data dari databasenya. Sekalian dia perbaiki, katanya.
+Jadi yang seharusnya ``hanya'' menukarkan kolom menjadi koding ulang
+kesemuanya.
+Memang boleh jadi hasilnya menjadi lebih baik, tetapi dia menjadi kerja
+lebih banyak. 
+Kalau jaman sekarang ini implikasinya adalah kepada penggunaan token
+yang lebih banyak.
+
+Contoh yang saya alami sendiri adalah seperti ini.
+Saya meminta program AI untuk membuatkan versi PDF dari chord dan
+lirik lagu yang saya buat dalam format teks (ASCII) biasa.
+Buatkan versi PDF yang rapi dari ``lagu.txt''.
+Dia kerjakan. Hasilnya adalah satu halaman PDF yang bagus tapi bentuknya
+potret bukan landscape. Saya lupa memberikan perintah itu.
+Saya minta dia membuatnya menjadi dua kolom (dua halaman dalam satu halaman)
+berbentuk landscape. Dia kerjakan. Hasilnya baik.
+
+Kemudian saya membuat versi baru dari berkas teks aslinya yaitu
+saya ubah urutan ``reff'' dan ``verse'' menjadi ``lagu2.txt''.
+Saya minta dia melakukan ulang apa yang sebelumnya dia buat.
+AI mengerjakan dan hasilnya bagus juga.
+
+Saya baru teringat bahwa judul dari lagu tersebut belum saya berikan,
+maka saya beri perintah untuk menuliskan judul lagu tersebut ke dalam
+berkas PDF yang ada. 
+Nah di sini ada ``masalah''.
+AI mengerjakan apa yang saya minta di ``lagu2.txt'', tetapi dia teringat
+bahwa tadi dia mengerjakan hal yang sama untuk ``lagu.txt''.
+Dia mengambil inisiatif untuk menambahkan judul juga di tugas lamanya itu.
+Jadi lagu2 dan lagu mendapatkan judulnya.
+Ini ``masalah'' karena saya tidak menginstruksikan dia untuk kerjaan lamanya
+itu. Cukup untuk kerjaan baru, lagu2 saja.
+Ternyata instruksi saya haru lebih spesifik lagi,
+misalnya ``hanya lakukan untuk kerjaan ini'' atau 
+``tidak perlu lakukan untuk kerjaan sebelumnya''.
+Mana kita kebayang bawa AI akan melakukan itu.
+Kalau kita menyuruh orang, kemungkinan besar dia hanya melakukannya untuk
+kerjaan yang ini saja.
+Kalau dikerjakan keduanya maka kerjaan menjadi lebih banyak dan tidak perlu
+(kalau dari kacamata manusia yang mengerjakannya).
+Untuk AI ini menghabiskan lebih banyak token.
+
+Analoginya adalah kalau kita meminta AI untuk mengoperasi jantung kita
+dan dia melihat paru-paru kita bermasalah, maka dia mengambil inisiatif
+untuk mengoperasi paru-paru. Sekalian. 
