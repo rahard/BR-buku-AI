@@ -13,25 +13,28 @@
 \contentsline {section}{\numberline {3.2}Tidak Dapat Dijelaskan}{19}{section.3.2}%
 \contentsline {section}{\numberline {3.3}Tidak Transparan}{19}{section.3.3}%
 \contentsline {section}{\numberline {3.4}Bias - Tidak Fair}{19}{section.3.4}%
-\contentsline {section}{\numberline {3.5}Pelanggaran Privasi}{19}{section.3.5}%
-\contentsline {section}{\numberline {3.6}Terlalu Banyak Menggunakan Energi}{20}{section.3.6}%
-\contentsline {section}{\numberline {3.7}AI Menghabiskan Air?}{20}{section.3.7}%
-\contentsline {chapter}{\chapternumberline {4}Tata Kelola AI}{22}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Siapa Yang Boleh Menggunakan AI}{23}{section.4.1}%
-\contentsline {chapter}{\chapternumberline {5}Pemrograman AI}{24}{chapter.5}%
-\contentsline {chapter}{\chapternumberline {6}AI dan Cybersecurity}{26}{chapter.6}%
-\contentsline {section}{\numberline {6.1}Prinsip Keamanan}{27}{section.6.1}%
-\contentsline {subsection}{Confidentiality}{27}{section*.3}%
-\contentsline {subsection}{Integrity}{28}{section*.4}%
-\contentsline {subsection}{Availability}{28}{section*.5}%
-\contentsline {section}{\numberline {6.2}Etika AI Untuk Cybersecurity}{28}{section.6.2}%
-\contentsline {section}{\numberline {6.3}AI untuk penetration testing}{29}{section.6.3}%
-\contentsline {subsection}{Recon}{30}{section*.6}%
-\contentsline {section}{\numberline {6.4}Source Code Bug / Flaw Detection}{32}{section.6.4}%
-\contentsline {section}{\numberline {6.5}Malware Detection}{33}{section.6.5}%
-\contentsline {chapter}{\chapternumberline {7}Kesadaran - Consciousness}{34}{chapter.7}%
-\contentsline {chapter}{\chapternumberline {8}Masalah AI}{35}{chapter.8}%
-\contentsline {section}{\numberline {8.1}Overdesign}{35}{section.8.1}%
-\contentsline {chapter}{Epilog}{38}{chapter*.8}%
-\contentsline {chapter}{Bibliografi}{39}{chapter*.10}%
-\contentsline {chapter}{Indeks}{40}{chapter*.11}%
+\contentsline {section}{\numberline {3.5}Kebocoran data}{20}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Pelanggaran Privasi}{21}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Penyalahgunaan AI - Misuse}{21}{section.3.7}%
+\contentsline {section}{\numberline {3.8}HaKI - IPR}{22}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Terlalu Banyak Menggunakan Energi}{22}{section.3.9}%
+\contentsline {section}{\numberline {3.10}AI Menghabiskan Air?}{22}{section.3.10}%
+\contentsline {chapter}{\chapternumberline {4}Tata Kelola AI}{24}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Siapa Yang Boleh Menggunakan AI}{25}{section.4.1}%
+\contentsline {chapter}{\chapternumberline {5}Pemrograman AI}{26}{chapter.5}%
+\contentsline {chapter}{\chapternumberline {6}AI dan Cybersecurity}{28}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Prinsip Keamanan}{29}{section.6.1}%
+\contentsline {subsection}{Confidentiality}{29}{section*.3}%
+\contentsline {subsection}{Integrity}{30}{section*.4}%
+\contentsline {subsection}{Availability}{30}{section*.5}%
+\contentsline {section}{\numberline {6.2}Etika AI Untuk Cybersecurity}{31}{section.6.2}%
+\contentsline {section}{\numberline {6.3}AI untuk penetration testing}{31}{section.6.3}%
+\contentsline {subsection}{Recon}{33}{section*.6}%
+\contentsline {section}{\numberline {6.4}Source Code Bug / Flaw Detection}{34}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Malware Detection}{35}{section.6.5}%
+\contentsline {chapter}{\chapternumberline {7}Kesadaran - Consciousness}{36}{chapter.7}%
+\contentsline {chapter}{\chapternumberline {8}Masalah AI}{37}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Overdesign}{37}{section.8.1}%
+\contentsline {chapter}{Epilog}{40}{chapter*.8}%
+\contentsline {chapter}{Bibliografi}{41}{chapter*.10}%
+\contentsline {chapter}{Indeks}{42}{chapter*.11}%

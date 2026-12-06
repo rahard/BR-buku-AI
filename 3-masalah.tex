@@ -74,16 +74,54 @@ darimana data set tersebut diperoleh, dan seterusnya.
 
 \section{Bias - Tidak Fair}
 Model AI juga dapat menghasilkan keluaran atau keputusan yang tidak fair.
-Ada contoh kasus di Amazon dalam hal pengelolaan sumber daya manusia (SDM).
+Ini bukan karena AI-nya memang meliki sifat tidak fair, tetapi dikarenakan
+data yang digunakan untuk pelatihan tidak \emph{balanced}.
+Maksudnya ada satu jenis data (satu kelas) yang lebih banyak daripada
+data kelas lainnya. Sehingga dia lebih akurat atau dapat dianggap lebih
+signifikan dibandingkan data lainnya.
+
+Ada contoh kasus klasik di Amazon dalam hal pengelolaan sumber daya manusia 
+(SDM). Mereka mencoba meneliti siapa saja yang memberikan kontribusi
+lebih banyak ke perusahaan (dengan ukuran ``keberhasilan'' yang 
+berbeda-beda).
+Hasilnya menunjukkan bahwa laki-laki berkulit putih yang paling banyak
+memberikan kontribusi.
+Akibatnya seorang wanita dan berkulit hitam akan mendapat perlakukan
+yang tidak sama. Tidak \emph{fair}. Mereka dianggap akan memberikan
+kontribusi yang lebih sedikit kepada perusahaan.
 Hal ini dapat terjadi karena data set tidak seimbang.
-Ada kelas yang lebih banyak datanya dibandingkan kelas lainnya.
-Sebagai contoh, untuk data SDM biasanya data laki-laki lebih banyak
-daripada data perempuan. Data yang njomplang ini akan menghasilkan bias.
+Data laki-laki berkulit putih jauh lebih banyak dari data lainnya.
+Terjadilah bias.
+
+\section{Kebocoran data}
+Sistem AI yang kita gunakan saat ini membutuhkan data untuk proses pelatihan
+(training).
+Data training tersebut dapat dibuat sendiri tetapi jumlahnya sangat terbatas.
+Oleh sebab itu banyak perusahaan yang mencari data dari sumber lain.
+Salah satunya adalah \textbf{data masukan dari pengguna}.
+Ketika kita menggunakan LLM atau menggunakan \emph{model} yang dikembangkan
+oleh perusahaan lain, periksa dulu \emph{terms of condition} (TOC)-nya.
+Seringkali mereka menyatakan bahwa data yang kita tuliskan akan menjadi
+bahan latih mereka sebagai imbalan dari jasa yang gratis.
+Tanpa disadari oleh pengguna, datanya bocor dan digunakan oleh penyedia
+jasa AI ini.
+
+Yang menjadi masalah adalah jika data tersebut adalah data rahasia perusahaan.
+Banyak orang di perusahaan (instansi) yang menggunakan layanan AI,
+misal chatxyz, dengan menggunakan data perusahaan.
+Mereka tidak tahu atau lupa bahwa data perusahaan itu banyak (sebagian besar)
+adalah rahasia perusahaan.
+
+Karyawan di dalam perusahaan ini seringkali ``curi-curi'' menggunakan AI
+karena tidak ada aturan atau panduan dari perusahaan.
+Akibatnya ada yang dikenal dengan istilah \emph{shadow AI}\index{shadow AI}, 
+yaitu AI yang tidak direstui oleh perusahaan.
+Lihat bagian tata kelola (Bab~\ref{bab:tatakelola}) untuk lebih detailnya..
+
 
 \section{Pelanggaran Privasi}
-Sistem AI yang kita gunakan saat ini membutuhkan data untuk proses pelatihan
-(training). Data yang dibutuhkan ini kadang berhubungan 
-dengan privasi.\index{privasi}
+Melanjutkan masalah pada bagian sebelumnya, yang terkait dengan 
+Data yang dibutuhkan ini kadang berhubungan dengan privasi.\index{privasi}
 Sebagai contoh, ketika kita mengembangkan sistem 
 \emph{face detection and recognition} maka kita membutuhkan banyak 
 data wajah. Di banyak negara, data wajah ini termasuk ranah privat
@@ -99,6 +137,37 @@ Data kesehatan ini merupakan data privat juga.
 Salah satu keunggulan negara Tiongkok adalah tidak adanya masalah
 terkait dengan privasi. Hasilnya adalah model-model yang dikembangkan
 di Tiongkok seringkali lebih baik di aspek ini.
+
+\section{Penyalahgunaan AI - Misuse}
+Seperti halnya \emph{tools} yang lain, AI dapat digunakan untuk kebaikan
+dan juga untuk kejahatan. 
+Ada banyak contoh penyalahgunaan AI (misuse), antara lain:
+\begin{itemize}
+\item hoax (membuat berita palsu dan disinformasi);
+\item deepfake (membuat wajah gadungan);
+\item phishing (personal information fishing).
+\end{itemize}
+Hal-hal ini terjadi karena adanya kemampuan AI untuk menghasilkan
+sesuatu; generative AI.
+Dia dapat dimodifikasi secara personal.
+Misalnya, email spam yang dulunya sama semua sekarang bisa dipersonalisasi
+sehingga setiap email yang masuk berbeda-beda gayanya.
+Orang akan tidak curiga bahwa email tersebut dibuat secara otomatis oleh
+mesin.
+
+
+\section{HaKI - IPR}
+Siapa yang memiliki hak intelektual (\emph{intellectual property}
+atau Hak atas Kekayaan Intelektual) dari karya yang dihasilkan oleh AI?
+Misalnya saya membuat musik yang seratus persen dibuat oleh AI
+berdasarkan perintah (\emph{prompt}) saya, apakah saya miliki
+hak cipta (\emph{copyright}) atau lagu tersebut?
+Semua negara masih kebingungan.
+
+Untuk saat ini ada pendapat di Amerika bahwa kalau pengguna tidak
+melakukan ``transformasi secara signifikan'' (misalnya hanya nge-promp)
+maka hasil karyanya tidak dapat dimiliki oleh pengguna tersebut.
+
 
 \section{Terlalu Banyak Menggunakan Energi}
 Seperti telah dijelaskan sebelumnya, AI membutuhkan GPU dalam jumlah yang besar
