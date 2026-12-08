@@ -1,8 +1,13 @@
 \chapter{Pemrograman AI}
+Bagian ini ada banyak hal yang bersifat teknis. Bagi yang hanya ingin
+mengetahui AI secara umum saja bagian ini dapat diloncati.
+Atau dapat dibaca secara sepintas saja karena ada bagian yang mungkin
+menarik.
+
 Ketika kita berbicara tentang AI kebanyakan adalah tentang 
 \textbf{menggunakan} AI, bukan \textbf{membuat} AI.
 Keduanya tentu saja sah.
-Bagaimana sesungguhnya pengembangan (development) dari AI?
+Bagaimana sesungguhnya pengembangan (development) dari sebuah sistem AI?
 
 Seperti sudah diuraikan di bagian sebelumnya bahwa AI itu melewati
 banyak fasa (dari tahun 1950 sampai sekarang).
@@ -14,21 +19,95 @@ Pengembangan AI dengan menggunakan komputer dan bahasa pemrograman
 juga melewati beberapa fasa.
 Pada jaman dahulu bahasa pemrogram untuk AI juga mulai dari bahasa C,
 bahasa Lisp\index{Lisp} (singkatan dari \emph{List Processing})
-yang dikembangkan oleh John McCarthy di tahun 1958 untuk proses simbolik dan AI, 
-dan sampai ke bahasa Prolog\index{Prolog} yang memang sangat fokus kepada AI.
+yang dikembangkan oleh John McCarthy di tahun 1958 untuk proses simbolik 
+dan AI, dan sampai ke bahasa Prolog\index{Prolog} yang 
+memang sangat fokus kepada AI.
 
 Pada saat ini banyak bahasa pemrograman yang dapat digunakan untuk
 mengembangkan AI.
-Salah satu bahasa pemrogram yang banyak digunakan adalah bahasa Python.
+Salah satu bahasa pemrogram yang banyak digunakan adalah 
+bahasa Python\index{python}~\cite{githubBRpython}.
 Nilai tambah dari bahasa Python adalah dia bisa digunakan untuk berbagai
 aplikasi. Tidak hanya untuk AI saja.
+Selain itu bahasa Python memiliki sangat banyak pustaka (\emph{library})
+untuk berbagai aplikasi.
+Itulah sebabnya saya menganjurkan untuk mempelajari bahasa Python.
+Dia bukan yang terbaik, tetapi dia yang paling banyak dipakai dimana-mana.
+Selalu terpakai.
+
+Ketika saya belajar AI, bahasa pemrograman yang saya gunakan adalah
+bahasa~C. Ini memang bahasa pemrograman yang powerfull
+tetapi tidak mudah bagi seorang pemula.
+
+Pemrograman AI agak sedikit berbeda dengan pemgrograman sistem yang ``biasa''.
+Umumnya kita mulai dari sebuah masalah.
+Misalnya kita ingin memiliki dua kedai kopi dan ingin membangun
+kedai kopi yang ketiga. Kita juga memiliki data pemesanan yang dilakukan
+secara online; data lokasi pemesan.
+Berdasarkan data tersebut kita ingin menempatkan kedai yang ketiga yang
+terdekat dengan pemesan-pemesan tersebut.
+Masalah seperti ini secara machine learning dapat diselesaikan dengan 
+\emph{k-means clustering}.
+Kita mulai dengan \textbf{algoritma} dan \textbf{struktur data}.
+Kemudian kita membuat \textbf{program} yang menerapkan keduanya.
+Setelah selesai maka kita memiliki sebuah program yang menerima 
+\textbf{input} dan menghasilkan \textbf{output}.
+Itu ada contoh pemrograman secara klasik.
+
+\begin{verbatim}
+input => program => output
+\end{verbatim}
+
+Pemrograman AI dengan cara ``belajar'' agak sedikit berbeda.
+Misal kita ingin membuat sebuah sistem AI (yang biasanya kita sebut
+sebagai \textbf{model}) yang dapat membedakan perempuan dan laki-laki
+dari foto. Maka kita mulai dengan koleksi file image foto
+perempuan dan laki-laki yang masing-masing sudah diberi label
+(dianotasi).
+Misalnya file \texttt{file1.jpg} berisi foto seorang perempuan, maka
+kita dapat membuat berkas \texttt{file1.xml} yang berisi label perempuan.
+Demikian pula untuk berkas-berkas lainnya.
+Diharapkan kita punya banyak (sekitar 10.000) foto yang berisi perempuan
+dan jumlah yang sama untuk foto laki-laki.
+
+Proses belajar dilakukan dengan memasukkan foto tersebut beserta labelnya
+ke dalam sebuah program training (learning, pembelajaran).
+Dalam proses training ini kita memasukkan foto1 (misal perempuan)
+dan model mengeluarkan hasilnya (misal laki-laki). Karena proses baru
+dimulai maka akan ada banyak kesalahan. Salah output.
+Ada algoritma \emph{backpropagation}\index{backpropagation} yang digunakan
+untuk mengoreksi bobot koneksi dari setiap node neuron di dalam model.
+Proses training ini dilakukan berulang-ulang (kadang jutaan kali)
+sampai tingkat akurasi tertentu dihasilkan oleh model.
+Setelah ini tercapai maka kita memiliki sebuah \textbf{model}
+yang dapat membedakan perempuan dan laki-laki dari foto.
+
+\begin{verbatim}
+data training => training => model
+\end{verbatim}
+
+Setelah mendapatkan model, maka model ini dapat digunakan seperti halnya
+kita menggunakan program konvensional.
+Dapat dikatakan bahwa model ini adalah ``program'' di dalam pemrograman
+konvensional.
+Model ini kemudian dapat digunakan dalam proses \emph{inferencing}
+untuk menentukan data yang baru.
+
+\begin{verbatim}
+data baru => model (inferencing) => keputusan
+\end{verbatim}
+
+Pembuatan program untuk melakukan training (dan inferencing)
+dapat menggunakan bahasa Python dan bahasa pemrograman lainnya.
+
 
 Salah satu tonggak kemudahan dalam pemrograman AI adalah munculnya
 pustaka dari Google yang bernama tensorflow\index{tensorflow}.
 Adanya tensorflow memudahkan dalam memprogram AI yang menggunakan
 konsep \emph{connectionist} dengan (artificial) Neural Network (ANN) itu.
 
-Ditambah lagi muncul pustaka yang bernama \emph{Keras}.
+Ditambah lagi muncul pustaka yang bernama 
+\emph{Keras}\footnote{https://keras.io/}\index{Keras}.
 Pustaka ini membuat desain arsitektur AI, misal untuk
 \emph{Convolutional Neural Network} menjadi lebih sederhana.
 
@@ -36,5 +115,8 @@ Hasil dari pemrograman ini disebut dengan \emph{model}.
 Model adalah kombinasi dari arsitektur neural network (susunan node
 dan keterhubungannya) yang digunakan dan nilai dari bobot (weights) 
 yang menghubungkan antar node tersebut.
+
+
+
 
 (Contoh kode python yang menggunakan Keras ini.)

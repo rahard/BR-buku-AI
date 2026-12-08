@@ -4,10 +4,13 @@
 \indexentry{shadow AI|hyperpage}{20}
 \indexentry{privasi|hyperpage}{21}
 \indexentry{Lisp|hyperpage}{26}
-\indexentry{Prolog|hyperpage}{26}
-\indexentry{tensorflow|hyperpage}{27}
-\indexentry{security|hyperpage}{28}
-\indexentry{confidentiality|hyperpage}{29}
-\indexentry{integrity|hyperpage}{29}
-\indexentry{availability|hyperpage}{29}
-\indexentry{hash function|hyperpage}{30}
+\indexentry{Prolog|hyperpage}{27}
+\indexentry{python|hyperpage}{27}
+\indexentry{backpropagation|hyperpage}{28}
+\indexentry{tensorflow|hyperpage}{29}
+\indexentry{Keras|hyperpage}{29}
+\indexentry{security|hyperpage}{30}
+\indexentry{confidentiality|hyperpage}{31}
+\indexentry{integrity|hyperpage}{31}
+\indexentry{availability|hyperpage}{31}
+\indexentry{hash function|hyperpage}{32}
