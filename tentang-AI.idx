@@ -9,8 +9,12 @@
 \indexentry{backpropagation|hyperpage}{28}
 \indexentry{tensorflow|hyperpage}{29}
 \indexentry{Keras|hyperpage}{29}
-\indexentry{security|hyperpage}{30}
-\indexentry{confidentiality|hyperpage}{31}
-\indexentry{integrity|hyperpage}{31}
-\indexentry{availability|hyperpage}{31}
-\indexentry{hash function|hyperpage}{32}
+\indexentry{data set|hyperpage}{31}
+\indexentry{arsitektur|hyperpage}{31}
+\indexentry{convolution network|hyperpage}{31}
+\indexentry{LSTM|hyperpage}{31}
+\indexentry{security|hyperpage}{32}
+\indexentry{confidentiality|hyperpage}{33}
+\indexentry{integrity|hyperpage}{33}
+\indexentry{availability|hyperpage}{33}
+\indexentry{hash function|hyperpage}{34}

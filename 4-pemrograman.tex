@@ -118,5 +118,83 @@ yang menghubungkan antar node tersebut.
 
 
 
+{\small
+\begin{verbatim}
+mnist = tf.keras.datasets.mnist
+(x_train, y_train), (x_test, y_test) = mnist.load_data()
 
-(Contoh kode python yang menggunakan Keras ini.)
+import matplotlib.pyplot as plt
+
+x_train = tf.keras.utils.normalize(x_train, axis=1)
+x_test = tf.keras.utils.normalize(x_test, axis=1)
+
+model = tf.keras.models.Sequential()
+model.add(tf.keras.layers.Flatten())
+model.add(tf.keras.layers.Dense(128, activation=tf.nn.relu))
+model.add(tf.keras.layers.Dense(128, activation=tf.nn.relu))
+model.add(tf.keras.layers.Dense(128, activation=tf.nn.relu))
+model.add(tf.keras.layers.Dense(10, activation=tf.nn.softmax))
+
+model.compile(optimizer='adam',
+              loss='sparse_categorical_crossentropy',
+              metrics=['accuracy'])
+
+model.fit(x_train, y_train, epochs=10)
+
+# samples to predict (inference)
+use_samples = [5, 38, 3949, 7389]
+samples_to_predict = []
+img_width=28
+img_height=28
+# Generate plots for samples
+for sample in use_samples:
+  # Generate a plot
+  reshaped_image = x_test[sample].reshape((img_width, img_height))
+  plt.imshow(reshaped_image)
+  plt.show()
+  # Add sample to array for prediction
+  samples_to_predict.append(x_test[sample])
+
+import numpy as np
+samples_to_predict = np.array(samples_to_predict)
+print(samples_to_predict.shape)
+
+predictions = model.predict(samples_to_predict)
+print(predictions)
+
+classes = np.argmax(predictions, axis=1)
+print(classes)
+\end{verbatim}
+}
+
+Contoh di atas adalah contoh pemrograman AI untuk membuat model
+yang mengenali angka dengan dataset dari MNIST.
+Ada tiga (3) hidden layer, yang ditandai dengan ``layers.Dense(128''.
+Proses training ditandai dengan baris ``model.fit''.
+
+
+\subsection{Data Set}\index{data set}
+Dalam contoh sebelumnya telat disebutkan bahwa minimal dibutuhkan
+data 10.000 (sepuluh ribu) foto untuk setiap kelas.
+Jadi bila kita ingin membedakan dua kelas (perempuan vs. laki-laki
+atau kucing vs anjing) maka minimal ada 20.000 foto.
+Jika datanya kurang, maka hasilnya kurang optimal\footnote{Untuk
+beberapa kasus, data 5000 kadang sudah mampu menghasilkan akurasi
+yang cukup.}, yang biasanya ditandai dengan akurasi yang rendah.
+
+Jika jumlah kelas lebih banyak, misal untuk mengenali angka 0-9,
+tetap saja dibutuhkan 10.000 untuk setiap kelasnya.
+Untuk sepuluh (10) kelas seperti itu, dibutuhkan 100.000 data.
+
+Bagaimana jika kita tidak memiliki data sebanyak itu?
+Dapatkah kita menggunakan data ``palsu'' yang kita buat sendiri?
+Boleh tetapi hasilnya biasanya kurang optimal.
+
+
+\subsection{Arsitektur}
+Arsitektur\index{arsitektur} dari sebuah jaringan (neural network) 
+bergantung kepada jenis aplikasinya. 
+Untuk aplikasi yang terkait dengan \emph{computer vision} biasanya
+kita mulai dengan arsitektur \emph{Deep Convolution Network}\index{convolution network}.
+Untuk aplikasi yang memiliki sejarah (history),
+maka gunakan arsitektur LSTM\index{LSTM}.
