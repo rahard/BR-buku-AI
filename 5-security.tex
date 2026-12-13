@@ -102,8 +102,13 @@ Ada beberapa pertanyaan yang harus kita jawab.
 \begin{itemize}
 \item Apakah kita memiliki ijin untuk melakukan pengujian terhadap
    sistem yang akan diuji?
+   Sebagai contoh, di beberapa negara melakukan percobaan penerobosan akses
+   (yang dilakukan sebagai bagian dari penetration testing)
+   tanpa ijin merupakan sebuah pelanggaran hukum.
 \item Batasan sistem yang dapat diuji.
-   Sistem mana saja dan kapan.
+   Sistem mana saja dan kapan dapat diuji.
+   Hal ini biasanya ditentukan sebagai \emph{scope of work} dari
+   kegiatan pengujuan.
 \end{itemize}
 
 \section{AI untuk penetration testing}
@@ -250,6 +255,32 @@ algoritma yang sudah standar.
 Untuk melakukan proses otentikasi sebaiknya menggunakan \emph{library}
 yang sudah ada saja daripada mengembangkan sendiri.
 
+
+\section{Automated Pentest}
+Pada bagian terdahulu meskipun menggunakan AI mekanisme pentest masih
+dilakukan secara bertahap dengan intervensi manusia.
+Human in the loop.
+Saat ini sudah ada beberapa sistem AI yang dapa melakukan pentest
+secara otomatis; one-click pentest.
+Sistem seperti ini menarik bagi banyak orang, terutama yang sering
+melakukan pentest untuk banyak sistem atau bahkan untuk pemula.
+
+Contoh automated pentest yang open source adalah Strix dan Artex.
+Tempat distribusi Artex bahkan sempat dihapuskan di bulah Oktober 2026.
+Namun ada beberapa tempat yang tetap menyediakan Artex.
+
+Ada beberapa hal yang perlu diperhatikan dari automated pentest ini.
+Yang pertama adalah harus adanya pembatasan (\emph{guardrail}) yang cukup.
+Jika tidak, proses pentest dapat melebar dan bahkan keluar dari
+intensi awal.
+Ada beberapa kasus yang awalnya meminta Artex untuk menguji sistem
+\emph{development}, tetapi pada akhirnya dia masuk juga ke
+sistem \emph{production}. Bahkan sempat mengotori database yang digunakan
+dalam production.
+
+Hal yang kedua, tools yang digunakan untuk mengerjakan sebuah task
+boleh jadi salah konfigurasi sehingga menghantam target terlalu keras
+dan bisa jadi mengakibatkan kerusakan atau \emph{denial of service} (DoS).
 
 \section{Malware Detection}
 Sudah ada beberapa penelitian terkait dengan pemanfaatan AI - dalam hal ini

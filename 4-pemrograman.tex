@@ -191,7 +191,27 @@ model.add(tf.keras.layers.Dense(128, activation=tf.nn.relu))
 model.add(tf.keras.layers.Dense(128, activation=tf.nn.relu))
 model.add(tf.keras.layers.Dense(128, activation=tf.nn.relu))
 model.add(tf.keras.layers.Dense(10, activation=tf.nn.softmax))
+\end{verbatim}
+}
 
+Sekarang kita membangun jaringan neural network-nya. Arsitekturnya.
+Contoh kodingan di atas menunjukkan salah satu arsitektur yang kita pilih,
+yaitu Convolutional Network.
+Pada baris pertama kita mengatakan bahwa kita menggunakan pustaka Keras
+untuk membangun layer-per-layer.
+Input dari pengguna dalam bentuk data image akan kita \emph{flatten}-kan.
+Data yang bernilai 0 atau 255 itu dimasukkan ke layer pertama.
+
+Setelah itu kita melihat ada tiga (3) later yang sama, ditandai dengan
+angka 128. (Lupakan tentang activatio tf.nn.relu sejenak.)
+Di bagian akhir kita melihat sebuah \emph{classifier} dengan 10 kelas
+yang akan ditampilkan dengan mekanisme \emph{softmax}, yaitu salah
+satu kelas akan ``menyala'' (memiliki angka yang signifikan, mendekati 1,
+dibandingkan dengan kelas-kelas lainnya).
+
+
+{\small
+\begin{verbatim}
 model.compile(optimizer='adam',
               loss='sparse_categorical_crossentropy',
               metrics=['accuracy'])
