@@ -117,6 +117,23 @@ dan keterhubungannya) yang digunakan dan nilai dari bobot (weights)
 yang menghubungkan antar node tersebut.
 
 
+\section{Contoh Pemrograman}
+Ini adalah contoh pemrograman AI dengan menggunakan tensorflow dan keras.
+Kita akan mencoba membuat sebuah \textbf{model} yang akan dapat mengenal
+angka yang ditulis dengan tangan; sebuah \emph{classifier} dengan 10 kelas
+(angka 0 sampai dengan 9).
+Data yang digunakan berasal dari database MNIST 
+(Modified National Institute of Standards and Technology).
+
+\begin{figure}[htb]
+    \centering
+    \includegraphics[width=1.0\textwidth]{images/mnist.png}
+    \caption{MNIST: angka}
+    \label{fig:mnist}
+\end{figure}
+
+Diberikan sebuah gambar (image) dari sebuah angka, model harus dapat 
+menebak angka berapa itu.
 
 {\small
 \begin{verbatim}
