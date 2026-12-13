@@ -24,7 +24,7 @@
 \contentsline {chapter}{\chapternumberline {5}Pemrograman AI}{26}{chapter.5}%
 \contentsline {section}{\numberline {5.1}Contoh Pemrograman}{29}{section.5.1}%
 \contentsline {subsection}{Data Set}{32}{section*.3}%
-\contentsline {subsection}{Arsitektur}{32}{section*.4}%
+\contentsline {subsection}{Arsitektur}{33}{section*.4}%
 \contentsline {chapter}{\chapternumberline {6}AI dan Cybersecurity}{34}{chapter.6}%
 \contentsline {section}{\numberline {6.1}Prinsip Keamanan}{35}{section.6.1}%
 \contentsline {subsection}{Confidentiality}{35}{section*.5}%

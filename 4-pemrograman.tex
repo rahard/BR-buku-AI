@@ -156,17 +156,35 @@ Setelah itu kita baca (download) database MNIST itu dengan menggunakan
 peritah ``load\_data()''. Lihatlah demikian mudahnya pemrograman ini.
 Dahulu, untuk satu langkah ini kita harus membuat berbaris-baris kode
 program.
+Data MNIST itu kita bagi menjadi dua kelompok, yaitu untuk training
+dan untuk testing (test).
+Data untuk testing tidak digunakan dalam proses training.
+Ini untuk memastikan bahwa ketika kita uji model kita, dia belum pernah
+melihat data test tersebut.
+Variabel x\_train berupa data image sementara
+variabel y\_train berisi label dari data tersebut.
+Jadi misalnya data x\_train berisi gambar angka 5, maka y\_train
+berisi angka 5.
 
 {\small
 \begin{verbatim}
 mnist = tf.keras.datasets.mnist
 (x_train, y_train), (x_test, y_test) = mnist.load_data()
 
-import matplotlib.pyplot as plt
-
 x_train = tf.keras.utils.normalize(x_train, axis=1)
 x_test = tf.keras.utils.normalize(x_test, axis=1)
+\end{verbatim}
+}
 
+Pada contoh program di atas, kita melakukan ``normalisasi''.
+Ini akan kita jelaskan lebih jauh ketika kita akan membahas pemrograman
+yang lebih rinci. Untuk saat ini ikuti saja kode di atas.
+(Jika tidak sabar, dapat membaca dokumentasi dari Keras tentang apa
+yang dilakukan dalam proses normalize tersebut.)
+
+
+{\small
+\begin{verbatim}
 model = tf.keras.models.Sequential()
 model.add(tf.keras.layers.Flatten())
 model.add(tf.keras.layers.Dense(128, activation=tf.nn.relu))
@@ -180,12 +198,15 @@ model.compile(optimizer='adam',
 
 model.fit(x_train, y_train, epochs=10)
 
+
 # samples to predict (inference)
 use_samples = [5, 38, 3949, 7389]
 samples_to_predict = []
 img_width=28
 img_height=28
+
 # Generate plots for samples
+import matplotlib.pyplot as plt
 for sample in use_samples:
   # Generate a plot
   reshaped_image = x_test[sample].reshape((img_width, img_height))
