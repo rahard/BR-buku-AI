@@ -1,7 +1,7 @@
 \begin{theindex}
 
   \item arsitektur, \hyperpage{32}
-  \item availability, \hyperpage{34}
+  \item availability, \hyperpage{35}
 
   \indexspace
 
@@ -10,12 +10,12 @@
   \indexspace
 
   \item ChatGPT, \hyperpage{1}
-  \item confidentiality, \hyperpage{34}
-  \item convolution network, \hyperpage{32}
+  \item confidentiality, \hyperpage{35}
+  \item convolution network, \hyperpage{33}
 
   \indexspace
 
-  \item data set, \hyperpage{31}
+  \item data set, \hyperpage{32}
 
   \indexspace
 
@@ -23,11 +23,11 @@
 
   \indexspace
 
-  \item hash function, \hyperpage{35}
+  \item hash function, \hyperpage{36}
 
   \indexspace
 
-  \item integrity, \hyperpage{34}
+  \item integrity, \hyperpage{35}
 
   \indexspace
 
@@ -36,7 +36,7 @@
   \indexspace
 
   \item Lisp, \hyperpage{26}
-  \item LSTM, \hyperpage{32}
+  \item LSTM, \hyperpage{33}
 
   \indexspace
 
@@ -46,11 +46,11 @@
 
   \item privasi, \hyperpage{21}
   \item Prolog, \hyperpage{27}
-  \item python, \hyperpage{27}
+  \item python, \hyperpage{27}, \hyperpage{29}
 
   \indexspace
 
-  \item security, \hyperpage{33}
+  \item security, \hyperpage{34}
   \item shadow AI, \hyperpage{20}
 
   \indexspace

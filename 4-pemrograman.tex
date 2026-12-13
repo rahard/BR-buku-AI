@@ -134,6 +134,28 @@ Data yang digunakan berasal dari database MNIST
 
 Diberikan sebuah gambar (image) dari sebuah angka, model harus dapat 
 menebak angka berapa itu.
+Pemrograman dilakukan dengan menggunakan bahasa Python\index{python}.
+Disarankan untuk menggunakan \emph{Google Colab}\footnote{Google
+Colab dapat diakses di https://colab.research.google.com/}
+agar fungsi / library yang dibutuhkan sudah ada semua.
+
+Langkah pertama yang dilakukan adalah membaca (import)
+tensorflow dan keras. Ini adalah standar pemrograman di python.
+Jika dibutuhkan kita dapat melihat versi dari tensorflow tersebut.
+Hapus tanda ``pagar'' di depan kode itu.
+
+{\small
+\begin{verbatim}
+import tensorflow as tf
+import tensorflow.keras as keras
+## print(tf.__version__)
+\end{verbatim}
+}
+
+Setelah itu kita baca (download) database MNIST itu dengan menggunakan
+peritah ``load\_data()''. Lihatlah demikian mudahnya pemrograman ini.
+Dahulu, untuk satu langkah ini kita harus membuat berbaris-baris kode
+program.
 
 {\small
 \begin{verbatim}
