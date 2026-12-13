@@ -207,6 +207,58 @@ juga sekalian dicari aplikasi (server) apa yang memberikan layanan tersebut.
 Proses ini biasanya disebut \emph{banner grabbing} karena dia mencoba
 menangkap banner yang biasanya ditampilkan oleh server.
 
+\subsection{Tahap-tahap Selanjutnya}
+Setelah melalui tahapan di atas, maka tahapan selanjutnya dapat dilakukan.
+Sebagai contoh pada tahap sebelumnya telah didapatkan beberapa
+potensi masalah (kelemahan).
+Maka pada tahap ini dapat dilakukan eksploitasi atau pembuktian terhadap
+kelemahan tersebut.
+Ini yang membedakan pentest dengan vulnerability assessment (VA).
+Pada VA, eksploitasi tidak perlu dilakukan.
+(Jika dilakukan ini berdasarkan kesepakatan bersama.)
+
+\section{Automated Pentest}
+Pada bagian terdahulu meskipun menggunakan AI mekanisme pentest masih
+dilakukan secara bertahap dengan intervensi manusia.
+Human in the loop.
+Saat ini sudah ada beberapa sistem AI yang dapa melakukan pentest
+secara otomatis; one-click pentest.
+Sistem seperti ini menarik bagi banyak orang, terutama yang sering
+melakukan pentest untuk banyak sistem atau bahkan untuk pemula.
+
+Contoh automated pentest yang open source adalah 
+Strix\footnote{https://github.com/usestrix/strix}
+dan Artex.
+Tempat distribusi Artex bahkan sempat dihapuskan di bulah Oktober 2026.
+Namun ada beberapa tempat yang tetap menyediakan Artex.
+
+Ada beberapa hal yang perlu diperhatikan dari automated pentest ini.
+Yang pertama adalah harus adanya pembatasan (\emph{guardrail}) yang cukup.
+Jika tidak, proses pentest dapat melebar dan bahkan keluar dari
+intensi awal.
+Ada beberapa kasus yang awalnya meminta Artex untuk menguji sistem
+\emph{development}, tetapi pada akhirnya dia masuk juga ke
+sistem \emph{production}. Bahkan sempat mengotori database yang digunakan
+dalam production.
+
+Hal yang kedua, tools yang digunakan untuk mengerjakan sebuah task
+boleh jadi salah konfigurasi sehingga menghantam target terlalu keras
+dan bisa jadi mengakibatkan kerusakan atau \emph{denial of service} (DoS).
+Sebagai contoh, langkah pertama dalam melakukan pentest atau
+vulnerability assessment adalah melakukan \emph{port scanning}.
+Langkah ini dapat dilakukan menggunakan program \textbf{nmap}.
+Program nmap ini memiliki beberapa \emph{option} (pilihan).
+Misalnya kita dapat menggunakan \emph{ping scan}, \emph{null scan} atau
+pilihan lainnya. 
+Pernah kami melakukan port scanning kepada sebuah server dan
+ternyata server melakukan proses reboot sehingga kami dipanggil oleh
+pihak klien. Sejak saat itu, kami sangat berhati-hati dalam mengeksekusi
+program apapun.
+Automated port scanning kadang tidak mempertimbangkan hal ini.
+Memang untuk kasus kami tersebut, server tersebut sangat buruk kondisinya
+tetapi tetap kami harus berhati-hati.
+Jangan sampai memeriksa pasien ternyata malah membuat pasien meninggal.
+
 
 \section{Source Code Bug / Flaw Detection}
 Pada bagian ini kita akan mencoba menggunakan AI untuk menguji kode
@@ -256,31 +308,6 @@ Untuk melakukan proses otentikasi sebaiknya menggunakan \emph{library}
 yang sudah ada saja daripada mengembangkan sendiri.
 
 
-\section{Automated Pentest}
-Pada bagian terdahulu meskipun menggunakan AI mekanisme pentest masih
-dilakukan secara bertahap dengan intervensi manusia.
-Human in the loop.
-Saat ini sudah ada beberapa sistem AI yang dapa melakukan pentest
-secara otomatis; one-click pentest.
-Sistem seperti ini menarik bagi banyak orang, terutama yang sering
-melakukan pentest untuk banyak sistem atau bahkan untuk pemula.
-
-Contoh automated pentest yang open source adalah Strix dan Artex.
-Tempat distribusi Artex bahkan sempat dihapuskan di bulah Oktober 2026.
-Namun ada beberapa tempat yang tetap menyediakan Artex.
-
-Ada beberapa hal yang perlu diperhatikan dari automated pentest ini.
-Yang pertama adalah harus adanya pembatasan (\emph{guardrail}) yang cukup.
-Jika tidak, proses pentest dapat melebar dan bahkan keluar dari
-intensi awal.
-Ada beberapa kasus yang awalnya meminta Artex untuk menguji sistem
-\emph{development}, tetapi pada akhirnya dia masuk juga ke
-sistem \emph{production}. Bahkan sempat mengotori database yang digunakan
-dalam production.
-
-Hal yang kedua, tools yang digunakan untuk mengerjakan sebuah task
-boleh jadi salah konfigurasi sehingga menghantam target terlalu keras
-dan bisa jadi mengakibatkan kerusakan atau \emph{denial of service} (DoS).
 
 \section{Malware Detection}
 Sudah ada beberapa penelitian terkait dengan pemanfaatan AI - dalam hal ini
