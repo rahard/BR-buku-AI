@@ -163,6 +163,50 @@ pengembang atau pemilik sistem. Apakah mereka dapat mengetahu data pengguna
 dan dapat melakukan transaksi fiktif (fraud) berdasarkan akses tersebut.
 Seharusnya tidak bisa.
 
+\subsection{Setup}
+Setup untuk pentest yang akan dibahas di buku ini mengikuti
+gambar~\ref{fig:pentestsetup}.
+Pelaku pentest digambarkan sebagai user dengan menggunakan notebook.
+Dia menggunakan agent yang sering disebut \emph{harness}.\index{harness}
+Untuk contoh ini harness yang digunakan adalah \textbf{opencode}.\index{opencode}
+Contoh yang lain antara lain \emph{antigravity}, \emph{pi}, dan seterusnya.
+Harness ini merupakan \emph{interface} yang menghubungkan
+pengguna dengan model dan MCP.
+
+\begin{figure}[htb]
+    \centering
+    \includegraphics[width=1.0\textwidth]{images/pentest-setup.png}
+    \caption{Setup Penetration Testing}
+    \label{fig:pentestsetup}
+\end{figure}
+
+Model dalam contoh kasus ini antara lain \texttt{deepseek-v4.1-flash},
+\texttt{glm-5.2}, dan seterusnya.
+Ada model yang berbayar dan ada yang gratisan (untuk penggunaan normal).
+
+Server MCP (Model Context Protocol) adalah jembatan antara model AI
+(dalam hal ini LLM) dengan data, file, atau aplikasi secara
+real time.
+Sebagai contoh kita dapat membuat sebuah server berbasis Kali Linux
+sebagai MCP server. Aplikasi-aplikasi (tools) di server Kali Linux
+ini kemudian dapat diakses dari LLM. Misal pengguna meminta untuk
+melakukan \emph{port scanning} ke sebuah IP dengan menggunakan 
+aplikasi \texttt{nmap} yang berada di server Kali Linux.
+LLM yang memformat perintah \texttt{nmap} beserta \emph{option}-nya
+dan kemudian memberikan perintah ini ke server MCP Kali Linux.
+Secara konsep kita dapat mengumpulkan tools terkait dengan proses
+tertentu dan menjadikan server tempat tools tersebut sebagai
+server MCP.
+
+Server MCP ini idealnya kita miliki sendiri tetapi kita dapat
+menggunakan server MCP miliki pihak lain.
+Sebagai contoh ada server MCP Shodan di \texttt{shodan.io}
+yang dapat digunakan untuk proses \emph{recon} atau OSINT.
+
+Setup yang diuraikan di atas merupakan sebuah konfigurasi \emph{typical}.
+Kita dapat membuat modifikasi dari konfigurasi itu.
+Selanjutnya kita kembali ke proses pentest.
+
 \subsection{Recon}
 Sebelum memulai pentest biasanya kita melakukan pemetaan terhadap target.
 Ini dilakukan agar proses pentest efektif.
@@ -206,6 +250,18 @@ Pada tahap recon seperti ini biasanya selain port terbuka yang dicari
 juga sekalian dicari aplikasi (server) apa yang memberikan layanan tersebut.
 Proses ini biasanya disebut \emph{banner grabbing} karena dia mencoba
 menangkap banner yang biasanya ditampilkan oleh server.
+Dari banner ini dapat diketahui versi dari server yang berjalan.
+Siapa tahu ada kelemahan (security hole) dari versi server tersebut.
+Ini nanti dapat dijadikan sebagai bahan di tahapan selanjutnya,
+di bagian eksploitasi.
+
+Tahapan recon juga dapat dilakukan dengan menggunakan cara lain yang
+lebih spesifik. Misalnya kita dapat menggunakan MCP Shodan (yang sudah
+kita setup sebelumnya) untuk melakukan recon atau 
+OSINT (open source intelligence)\index{OSINT}, yaitu mengumpulkan 
+data berdasarkan informasi yang tersedia secara publik.
+Proses OSINT ini merupakan proses yang legal karena data diperoleh
+tanpa menerobos pertahanan sistem tertutup.
 
 \subsection{Tahap-tahap Selanjutnya}
 Setelah melalui tahapan di atas, maka tahapan selanjutnya dapat dilakukan.
@@ -225,12 +281,20 @@ Saat ini sudah ada beberapa sistem AI yang dapa melakukan pentest
 secara otomatis; one-click pentest.
 Sistem seperti ini menarik bagi banyak orang, terutama yang sering
 melakukan pentest untuk banyak sistem atau bahkan untuk pemula.
+Hal ini menurunkan tingkat kesulitan (lower the barrier) untuk
+melakukan pentest.
+Namun ini menjadi masalah tersendiri.
+
 
 Contoh automated pentest yang open source adalah 
-Strix\footnote{https://github.com/usestrix/strix}
-dan Artex.
+Strix\footnote{https://github.com/usestrix/strix}\index{strix},
+Hexstrike\footnote{https://github.com/0x4m4/hexstrike-ai}\index{hexstrike},
+dan Artex\footnote{https://github.com/jiwoochris/artex-global}\index{artex}.
 Tempat distribusi Artex bahkan sempat dihapuskan di bulah Oktober 2026.
 Namun ada beberapa tempat yang tetap menyediakan Artex.
+Bocoran dari Artex ini ternyata banyak digunakan oleh orang Indonesia
+untuk melakukan penyerangan kemana-mana. 
+Ini dilaporkan oleh Stealthmole\footnote{https://artex.mole-lab.org/}.
 
 Ada beberapa hal yang perlu diperhatikan dari automated pentest ini.
 Yang pertama adalah harus adanya pembatasan (\emph{guardrail}) yang cukup.

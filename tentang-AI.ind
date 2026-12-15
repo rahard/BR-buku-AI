@@ -1,6 +1,7 @@
 \begin{theindex}
 
   \item arsitektur, \hyperpage{33}
+  \item artex, \hyperpage{42}
   \item availability, \hyperpage{35}
 
   \indexspace
@@ -23,7 +24,9 @@
 
   \indexspace
 
+  \item harness, \hyperpage{39}
   \item hash function, \hyperpage{36}
+  \item hexstrike, \hyperpage{42}
 
   \indexspace
 
@@ -44,6 +47,10 @@
 
   \indexspace
 
+  \item opencode, \hyperpage{39}
+
+  \indexspace
+
   \item privasi, \hyperpage{21}
   \item Prolog, \hyperpage{27}
   \item python, \hyperpage{27}, \hyperpage{29}
@@ -52,6 +59,7 @@
 
   \item security, \hyperpage{34}
   \item shadow AI, \hyperpage{20}
+  \item strix, \hyperpage{42}
 
   \indexspace
 
