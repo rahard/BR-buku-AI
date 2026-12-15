@@ -97,7 +97,14 @@ Beberapa contoh aplikasi AI di bidang keamanan antara lain:
 Sebelum menerapkan AI untuk berbagai kegiatan 
 security, seperti melakukan \emph{penetration testing}.
 kita harus mulai membicarakan tentang etikanya dahulu.
-Ada beberapa pertanyaan yang harus kita jawab.
+Ada istilah yang disebut \emph{ethical hacking}:
+\begin{quote}
+Tindakan pengujian keamanan sistem \textbf{secara terotorisasi} 
+untuk mengidentifikasi celah kerentanan sebelum dieksploitasi 
+pihak tidak bertanggung jawab.
+\end{quote}
+
+Ada beberapa hal yang harus diperhatikan.
 
 \begin{itemize}
 \item Apakah kita memiliki ijin untuk melakukan pengujian terhadap
@@ -105,11 +112,20 @@ Ada beberapa pertanyaan yang harus kita jawab.
    Sebagai contoh, di beberapa negara melakukan percobaan penerobosan akses
    (yang dilakukan sebagai bagian dari penetration testing)
    tanpa ijin merupakan sebuah pelanggaran hukum.
-\item Batasan sistem yang dapat diuji.
+   Ijin ini biasanya terdokumentasi (tertulis), misal dalam bentuk
+   sebuah kontrak kerjasama.
+\item Batasan atau ruang lingkup sistem yang dapat diuji.
    Sistem mana saja dan kapan dapat diuji.
-   Hal ini biasanya ditentukan sebagai \emph{scope of work} dari
-   kegiatan pengujuan.
+   Hal ini biasanya ditentukan sebagai ruang lingkup dari
+   kegiatan pengujian.
+\item Kerahasiaan data.
+   Ada dokumen NDA\index{NDA} (non-disclosure agreement), 
+   yang menyatakan bahwa penguji tidak boleh membocorkan 
+   hasil temuannya.
+\item Transparansi pelaporan.
+   Adanya pelaporan dari hasil temuan dan saran perbaikan.
 \end{itemize}
+
 
 \section{AI untuk penetration testing}
 Salah satu yang nampak mulai banyak aplikasinya adalah pemanfaatan AI
@@ -180,9 +196,27 @@ pengguna dengan model dan MCP.
     \label{fig:pentestsetup}
 \end{figure}
 
+Model adalah hasil proses pelatihan (seperti telah dijelaskan
+pada bagian ``Pemrograman''.
+Fungsi model antara lain:
+\begin{itemize}
+\item menerjemahkan keinginan pengguna melalui percakapan (prompt);
+\item memberikan usulan langkah-langkah yang harus dilakukan 
+   sesuai dengan perintah pengguna;
+\item mengakses tools (memberikan perintah kepada tools) secara
+   lokal atau melalui MCP;
+\item membaca hasil keluaran tools, memahaminya, dan menyampaikan
+   kepada pengguna tentang pemahaman tersebut.
+\end{itemize}
+
 Model dalam contoh kasus ini antara lain \texttt{deepseek-v4.1-flash},
 \texttt{glm-5.2}, dan seterusnya.
 Ada model yang berbayar dan ada yang gratisan (untuk penggunaan normal).
+Ada model yang memiliki \emph{guardrail} yang terlalu ketat sehingga
+tidak mau menjalankan peritah pengguna ketika melakukan pentest.
+Untuk itu seringkali dibahas tentang model yang bebas atau
+dikenal dengan istilah \emph{uncensored}.
+Model-model yang \emph{uncensored} ini biasanya diperoleh dari Tiongkok.
 
 Server MCP (Model Context Protocol) adalah jembatan antara model AI
 (dalam hal ini LLM) dengan data, file, atau aplikasi secara
@@ -254,6 +288,17 @@ Dari banner ini dapat diketahui versi dari server yang berjalan.
 Siapa tahu ada kelemahan (security hole) dari versi server tersebut.
 Ini nanti dapat dijadikan sebagai bahan di tahapan selanjutnya,
 di bagian eksploitasi.
+
+\begin{verbatim}
+Simpan hasil recon dalam berkas "hasil.md"
+\end{verbatim}
+
+Salah satu kebiasaan baik adalah menyimpan hasil recon sebelumnya
+dalam sebuah berkas untuk keperluan analisis selanjutnya atau
+untuk pelaporan.
+Kita simpan hasil dalam berkas berformat \emph{marked down} (MD).
+Dalam contoh di atas kita simpan hasilnya ke dalam berkas 
+\texttt{hasil.md}.
 
 Tahapan recon juga dapat dilakukan dengan menggunakan cara lain yang
 lebih spesifik. Misalnya kita dapat menggunakan MCP Shodan (yang sudah
