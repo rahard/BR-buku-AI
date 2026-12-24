@@ -1,70 +1,70 @@
 \begin{theindex}
 
-  \item arsitektur, \hyperpage{33}
-  \item artex, \hyperpage{44}
-  \item availability, \hyperpage{35}
+  \item arsitektur, \hyperpage{34}
+  \item artex, \hyperpage{45}
+  \item availability, \hyperpage{36}
 
   \indexspace
 
-  \item backpropagation, \hyperpage{28}
+  \item backpropagation, \hyperpage{29}
 
   \indexspace
 
   \item ChatGPT, \hyperpage{1}
-  \item confidentiality, \hyperpage{35}
-  \item convolution network, \hyperpage{33}
+  \item confidentiality, \hyperpage{36}
+  \item convolution network, \hyperpage{34}
 
   \indexspace
 
-  \item data set, \hyperpage{33}
+  \item data set, \hyperpage{34}
 
   \indexspace
 
-  \item GPU, \hyperpage{13}
+  \item GPU, \hyperpage{14}
 
   \indexspace
 
-  \item harness, \hyperpage{39}
-  \item hash function, \hyperpage{36}
-  \item hexstrike, \hyperpage{44}
+  \item harness, \hyperpage{40}
+  \item hash function, \hyperpage{37}
+  \item hexstrike, \hyperpage{45}
 
   \indexspace
 
-  \item integrity, \hyperpage{35}
+  \item integrity, \hyperpage{36}
 
   \indexspace
 
-  \item Keras, \hyperpage{29}
+  \item Keras, \hyperpage{30}
 
   \indexspace
 
-  \item Lisp, \hyperpage{26}
-  \item LSTM, \hyperpage{33}
+  \item Lisp, \hyperpage{27}
+  \item LSTM, \hyperpage{34}
 
   \indexspace
 
-  \item NDA, \hyperpage{37}
-  \item Nvidia, \hyperpage{14}
+  \item NDA, \hyperpage{38}
+  \item Nvidia, \hyperpage{15}
 
   \indexspace
 
-  \item opencode, \hyperpage{39}
-  \item OSINT, \hyperpage{43}
+  \item opencode, \hyperpage{40}
+  \item OSINT, \hyperpage{44}
 
   \indexspace
 
-  \item privasi, \hyperpage{21}
-  \item Prolog, \hyperpage{27}
-  \item python, \hyperpage{27}, \hyperpage{29}
+  \item privasi, \hyperpage{22}
+  \item Prolog, \hyperpage{28}
+  \item python, \hyperpage{28}, \hyperpage{30}
 
   \indexspace
 
-  \item security, \hyperpage{34}
-  \item shadow AI, \hyperpage{20}
-  \item strix, \hyperpage{44}
+  \item security, \hyperpage{35}
+  \item shadow AI, \hyperpage{21}
+  \item strix, \hyperpage{45}
 
   \indexspace
 
-  \item tensorflow, \hyperpage{29}
+  \item tensorflow, \hyperpage{30}
 
 \end{theindex}

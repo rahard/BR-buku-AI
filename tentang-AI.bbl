@@ -11,6 +11,11 @@ Dan Farmer and Wietse Venema.
 \newblock Improving the security of your site by breaking into it.
 \newblock \url{https://www.alw.nih.gov/Security/admin/farmer.html}, 1993.
 
+\bibitem{hofstadter1979godel}
+Douglas~R. Hofstadter.
+\newblock {\em G{\"o}del, Escher, Bach: An Eternal Golden Braid}.
+\newblock Basic Books, New York, 1979.
+
 \bibitem{dimitrikesadaran}
 Dimitri Mahayana.
 \newblock {\em AI dan Kesadaran: Menjelajahi Pikiran di Ambang Mesin}.
