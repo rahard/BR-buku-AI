@@ -203,7 +203,10 @@ Input dari pengguna dalam bentuk data image akan kita \emph{flatten}-kan.
 Data yang bernilai 0 atau 255 itu dimasukkan ke layer pertama.
 
 Setelah itu kita melihat ada tiga (3) later yang sama, ditandai dengan
-angka 128. (Lupakan tentang activatio tf.nn.relu sejenak.)
+angka 128. (Lupakan tentang activation=tf.nn.relu sejenak.)
+Nantinya Anda bisa mencoba menambahkan layer-layer l;agi menjadi lima (5)
+dengan menambahkan dua baris lagi perintah yang sama.
+
 Di bagian akhir kita melihat sebuah \emph{classifier} dengan 10 kelas
 yang akan ditampilkan dengan mekanisme \emph{softmax}, yaitu salah
 satu kelas akan ``menyala'' (memiliki angka yang signifikan, mendekati 1,
@@ -217,8 +220,39 @@ model.compile(optimizer='adam',
               metrics=['accuracy'])
 
 model.fit(x_train, y_train, epochs=10)
+\end{verbatim}
+}
+
+Bagian di atas adalah proses belajarnya.
+Awalnya kita memilih beberapa konfigurasi seperti \emph{optimizer}
+yang akan digunakan. Untuk penjelasan kali ini kita gunakan apa ada saja dulu.
+Nanti setelah ini jalan baru kita bisa lakukan \emph{fine tuning}.
+
+Bagian \texttt{model.fit} adalah bagian yang sesungguhnya melakukan
+proses training dengan sepuluh (10) \emph{epoch}.
+Untuk sementara ini proses belajar dapat dibayangkan dilakukan dalam
+sepuluh ronde.
+Semakin banyak epoch-nya, semakin lama proses belajarnya.
+Ketika dijalankan nanti di layar akan ditampilkan nilai kebagusan dari
+hasil belajar ini. ``Kebagusan'' ini ditentukan oleh
+\emph{loss function} yang kita tentukan di baris sebelumnya.
+Misalnya dalam 10 \emph{epoch} akurasi baru mencapai 70\%
+dan kita berharap mencapai 90\%, maka seharusnya \emph{epoch}-nya
+ditambah.
+
+Hasil dari proses belajar (training) ini adalah sebuah
+\emph{model}\index{model}, yaitu kombinasi dari dari arsitektur
+dan nilai dari bobot (\emph{weights}).\index{weights}
+Inilah yang nantinya digunakan pada proses yang disebut
+\emph{inferencing}\index{inferencing}.
 
 
+Proses selanjutnya adalah percobaan untuk memastikan bahwa model
+yang kita buat sudah baik.
+Contoh berikutnya adalah mencoba model untuk menebak empat contoh.
+
+{\small
+\begin{verbatim}
 # samples to predict (inference)
 use_samples = [5, 38, 3949, 7389]
 samples_to_predict = []
@@ -278,3 +312,27 @@ Untuk aplikasi yang terkait dengan \emph{computer vision} biasanya
 kita mulai dengan arsitektur \emph{Deep Convolution Network}\index{convolution network}.
 Untuk aplikasi yang memiliki sejarah (history),
 maka gunakan arsitektur LSTM\index{LSTM}.
+
+
+
+\section{Vibe Coding}
+Pada bagian sebelumnya kita mempelajari pemrograman untuk membuat
+sebuah model. Setelah jadi, model ini dapat kita gunakan untuk 
+pekerjaan lain --- termasuk membuat program. Jadi seperti rekursif.
+Kadang bahkan kita menyerahkan semua pemrogram kepada AI.
+Ini yang sering disebut dengan \emph{vibe coding}.\index{vibe coding}
+
+Apakah vibe coding ini bagus atau jelek?
+Jawaban singkatnya adalah ``tergantung''.
+Untuk membuat program kecil untuk keperluan diri sendiri, maka ini bagus.
+Untuk membuat program dalam skala besar seperti untuk enterprise,
+maka ini kurang cocok. Nanti akan sulit dalam hal \emph{maintainability}.
+Untuk membuat sebuah kandang ayam atau kandang kucing kita tidak perlu
+kuliah Arisitektur atau Sipil.
+Untuk membuat sebuah hotel 17 tingkat tentu saja harus memiliki keilmuan
+yang didapat dari pendidikan yang mendalam.
+
+Saya sendiri melakukan vibe coding untuk hal-hal yang sederhana.
+Misalnya saya membutuhkan sebuah program untuk membersihkan folder
+Download saya yang seringkali diisi oleh file yang sama isinya.
+Untuk ini saya menggunakan vibe coding.

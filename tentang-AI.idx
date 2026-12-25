@@ -10,19 +10,24 @@
 \indexentry{tensorflow|hyperpage}{30}
 \indexentry{Keras|hyperpage}{30}
 \indexentry{python|hyperpage}{30}
-\indexentry{data set|hyperpage}{34}
-\indexentry{arsitektur|hyperpage}{34}
-\indexentry{convolution network|hyperpage}{34}
-\indexentry{LSTM|hyperpage}{34}
-\indexentry{security|hyperpage}{35}
-\indexentry{confidentiality|hyperpage}{36}
-\indexentry{integrity|hyperpage}{36}
-\indexentry{availability|hyperpage}{36}
-\indexentry{hash function|hyperpage}{37}
-\indexentry{NDA|hyperpage}{38}
-\indexentry{harness|hyperpage}{40}
-\indexentry{opencode|hyperpage}{40}
-\indexentry{OSINT|hyperpage}{44}
-\indexentry{strix|hyperpage}{45}
-\indexentry{hexstrike|hyperpage}{45}
-\indexentry{artex|hyperpage}{45}
+\indexentry{model|hyperpage}{34}
+\indexentry{weights|hyperpage}{34}
+\indexentry{inferencing|hyperpage}{34}
+\indexentry{data set|hyperpage}{35}
+\indexentry{arsitektur|hyperpage}{35}
+\indexentry{convolution network|hyperpage}{35}
+\indexentry{LSTM|hyperpage}{35}
+\indexentry{vibe coding|hyperpage}{36}
+\indexentry{security|hyperpage}{37}
+\indexentry{confidentiality|hyperpage}{38}
+\indexentry{integrity|hyperpage}{38}
+\indexentry{availability|hyperpage}{38}
+\indexentry{hash function|hyperpage}{39}
+\indexentry{NDA|hyperpage}{40}
+\indexentry{harness|hyperpage}{42}
+\indexentry{opencode|hyperpage}{42}
+\indexentry{shodan|hyperpage}{44}
+\indexentry{OSINT|hyperpage}{46}
+\indexentry{strix|hyperpage}{47}
+\indexentry{hexstrike|hyperpage}{47}
+\indexentry{artex|hyperpage}{47}
