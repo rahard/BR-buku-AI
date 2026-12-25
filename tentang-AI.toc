@@ -26,23 +26,23 @@
 \contentsline {subsection}{Data Set}{35}{section*.3}%
 \contentsline {subsection}{Arsitektur}{35}{section*.4}%
 \contentsline {section}{\numberline {5.2}Vibe Coding}{35}{section.5.2}%
-\contentsline {chapter}{\chapternumberline {6}AI dan Cybersecurity}{37}{chapter.6}%
-\contentsline {section}{\numberline {6.1}Prinsip Keamanan}{38}{section.6.1}%
-\contentsline {subsection}{Confidentiality}{38}{section*.5}%
-\contentsline {subsection}{Integrity}{39}{section*.6}%
-\contentsline {subsection}{Availability}{39}{section*.7}%
-\contentsline {section}{\numberline {6.2}Etika AI Untuk Cybersecurity}{40}{section.6.2}%
-\contentsline {section}{\numberline {6.3}AI untuk penetration testing}{41}{section.6.3}%
-\contentsline {subsection}{Setup}{42}{section*.8}%
-\contentsline {subsection}{Recon}{44}{section*.9}%
-\contentsline {subsection}{Tahap-tahap Selanjutnya}{46}{section*.10}%
-\contentsline {section}{\numberline {6.4}Automated Pentest}{47}{section.6.4}%
-\contentsline {section}{\numberline {6.5}Source Code Bug / Flaw Detection}{48}{section.6.5}%
-\contentsline {section}{\numberline {6.6}Malware Detection}{49}{section.6.6}%
-\contentsline {chapter}{\chapternumberline {7}Kesadaran - Consciousness}{51}{chapter.7}%
-\contentsline {chapter}{\chapternumberline {8}Masalah AI}{52}{chapter.8}%
-\contentsline {section}{\numberline {8.1}Overdesign}{52}{section.8.1}%
-\contentsline {section}{\numberline {8.2}Model, model, dan model}{54}{section.8.2}%
-\contentsline {chapter}{Epilog}{56}{chapter*.12}%
-\contentsline {chapter}{Bibliografi}{57}{chapter*.14}%
-\contentsline {chapter}{Indeks}{58}{chapter*.15}%
+\contentsline {chapter}{\chapternumberline {6}AI dan Cybersecurity}{38}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Prinsip Keamanan}{39}{section.6.1}%
+\contentsline {subsection}{Confidentiality}{39}{section*.5}%
+\contentsline {subsection}{Integrity}{40}{section*.6}%
+\contentsline {subsection}{Availability}{40}{section*.7}%
+\contentsline {section}{\numberline {6.2}Etika AI Untuk Cybersecurity}{41}{section.6.2}%
+\contentsline {section}{\numberline {6.3}AI untuk penetration testing}{42}{section.6.3}%
+\contentsline {subsection}{Setup}{43}{section*.8}%
+\contentsline {subsection}{Recon}{45}{section*.9}%
+\contentsline {subsection}{Tahap-tahap Selanjutnya}{47}{section*.10}%
+\contentsline {section}{\numberline {6.4}Automated Pentest}{48}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Source Code Bug / Flaw Detection}{49}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Malware Detection}{50}{section.6.6}%
+\contentsline {chapter}{\chapternumberline {7}Kesadaran - Consciousness}{52}{chapter.7}%
+\contentsline {chapter}{\chapternumberline {8}Masalah AI}{53}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Overdesign}{53}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Model, model, dan model}{55}{section.8.2}%
+\contentsline {chapter}{Epilog}{57}{chapter*.12}%
+\contentsline {chapter}{Bibliografi}{58}{chapter*.14}%
+\contentsline {chapter}{Indeks}{59}{chapter*.15}%
